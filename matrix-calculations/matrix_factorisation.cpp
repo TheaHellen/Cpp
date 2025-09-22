@@ -3,11 +3,9 @@
 #include <fstream>
 #include <iomanip>
 #include <cmath>
-//You may include more header files if you wish//
 
 //////////////////////////////////////////////////////////////////////////
-//Function Prototypes - You can add more to this if you wish, but do not
-//change these functions
+//Function Prototypes
 void ReadMatrix(std::string name,int& noRows,int& noCols,double**& matrix);
 void PrintMatrix(int noRows,int noCols,double** matrix);
 //////////////////////////////////////////////////////////////////////////
@@ -48,7 +46,7 @@ int main()
 }
 
 //////////////////////////////////////////////////////////////////////////
-//Function Declarations - do not alter
+//Function Declarations
 //////////////////////////////////////////////////////////////////////////
 
 //Function to read matrix and rhs vector from file
